@@ -2,9 +2,6 @@
 
 COS30019 Introduction to Artificial Intelligence – Assignment 2, Part B (Machine Learning and Software Integration)
 
-**Team:** Chung Zhe TONG (105804977) · Esther Ee Qian LING (104381903) · Kim Teck YAP (104393681) · Elvin Ung Hao HII (105804197)
-**Tutorial group:** Group 2 · **Tutor:** Dr Joel Chia Ming Than
-
 TBRGS predicts traffic flow at the SCATS intersections of the City of Boroondara (VicRoads, October 2006), converts the predicted flow into road speeds and travel times, and uses the search algorithms from Assignment 2A together with Yen's algorithm to return **up to five fastest routes** between any two SCATS sites.
 
 ```
